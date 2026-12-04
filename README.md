@@ -1,10 +1,7 @@
-# Khushboo Mishra — Creative Portfolio
+# The Shape of Ideas — Khushboo Mishra
 
-Static website. Open index.html to preview. Keep the assets folder next to index.html.
+Static interactive 3D-style exhibition portfolio. Open index.html with its assets and world.js, or deploy the entire folder to GitHub Pages or Vercel (Other framework, no build).
 
-First-visit intro plays once per browser tab session, automatically closes in 2.6 seconds, and can be skipped. Direct section links and reduced-motion preferences bypass the intro. The WhatsApp link opens a prefilled project brief, which the visitor must send manually.
+Controls: drag on gallery, left/right arrows, numbers 1–5, guided tour, immersive overlay (Escape to exit). Reduced-motion preferences are respected for the automatic entrance and camera easing.
 
-## GitHub Pages
-Create a repository, push these files to main, then select Settings > Pages > Deploy from a branch > main > / (root) > Save. Use the resulting public URL. No build step is required.
-
-Your Solutions is a concept preview; project contribution details for other showcased sites are not asserted. Third-party images remain attributed to their sources. Verify external links, permissions and the WhatsApp number before publication.
+The gallery uses custom software perspective projection in Canvas 2D, including polygonal 3D meshes and image textures; no WebGL dependency. Your Solutions and Destiny thumbnails are illustrative; three other thumbnails originate from public websites. External website contributions are unspecified. Verify external links and WhatsApp before publishing.
